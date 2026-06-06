@@ -272,7 +272,7 @@ export default function UpdateBlockEditor({ article }: Props) {
           <button
             onClick={updateArticle}
             disabled={isSaving}
-            className="dm-sans rounded-lg bg-stone-950 px-6 py-3 text-sm font-medium uppercase tracking-wide text-white transition hover:bg-stone-800 disabled:cursor-not-allowed disabled:opacity-50"
+            className="dm-sans cursor-pointer rounded-lg bg-stone-950 px-6 py-3 text-sm font-medium uppercase tracking-wide text-white transition hover:bg-stone-800 disabled:cursor-not-allowed disabled:opacity-50"
           >
             {isSaving ? "Updating..." : "Update Article"}
           </button>
