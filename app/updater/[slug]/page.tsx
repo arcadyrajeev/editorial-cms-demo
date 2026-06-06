@@ -28,9 +28,9 @@ export default async function EditorWrapper({ params }: Props) {
   }
 
   return (
-    <div className="min-h-screen bg-stone-50 p-10">
+    <div className="min-h-screen bg-stone-50 ">
       {/* Navigation */}
-      <div className="sticky top-0 z-50 border-b border-stone-200 bg-stone-50/80 backdrop-blur-xl">
+      <div className="sticky mb-10 top-0 z-50 border-b border-stone-200 bg-stone-50/80 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
           {/* Left */}
           <Link
