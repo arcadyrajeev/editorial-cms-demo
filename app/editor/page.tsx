@@ -25,14 +25,14 @@ export default function EditorWrapper() {
           <div className="hidden items-center gap-6 md:flex">
             <Link
               href="/editor"
-              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-500 transition hover:text-stone-950"
+              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-950"
             >
               Editor
             </Link>
 
             <Link
               href="/articles"
-              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-950"
+              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-500 transition hover:text-stone-950"
             >
               Articles
             </Link>

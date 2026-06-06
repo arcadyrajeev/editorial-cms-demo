@@ -51,7 +51,7 @@ export default async function EditorWrapper({ params }: Props) {
 
             <Link
               href="/articles"
-              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-950"
+              className="dm-sans text-xs uppercase tracking-[0.2em] text-stone-500 transition hover:text-stone-950"
             >
               Articles
             </Link>
